@@ -17,10 +17,91 @@ class Home extends StatelessWidget {
         centerTitle: true,
         backgroundColor: Colors.green,
       ),
-      body: Padding(
-        padding: EdgeInsets.all(90.0),
-        child: Text('Hello, Developer!'),
+      body: Row(
+        children: [
+          Expanded(flex: 6, child: Image.asset('assets/images/study-1.jpg')),
+          Expanded(
+            flex: 3,
+            child: Container(
+              padding: EdgeInsets.all(30.0),
+              color: Colors.grey[400],
+              child: Text('1'),
+            ),
+          ),
+          Expanded(
+            flex: 3,
+            child: Container(
+              padding: EdgeInsets.all(30.0),
+              color: Colors.indigo,
+              child: Text('2'),
+            ),
+          ),
+          Expanded(
+            flex: 3,
+            child: Container(
+              padding: EdgeInsets.all(30.0),
+              color: Colors.teal,
+              child: Text('3'),
+            ),
+          ),
+        ],
       ),
+      // Column(
+      //   mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+      //   crossAxisAlignment: CrossAxisAlignment.center,
+      //   children: [
+      //     Row(
+      //       children: [
+      //         Text('Hello,'),
+      //         Text('World!'),
+      //         Container(
+      //           padding: EdgeInsets.all(20.0),
+      //           color: Colors.grey[400],
+      //           child: Text('Hiii'),
+      //         ),
+      //       ],
+      //     ),
+      //     Container(
+      //       padding: EdgeInsets.all(20.0),
+      //       color: Colors.grey[400],
+      //       child: Text('One'),
+      //     ),
+      //     Container(
+      //       padding: EdgeInsets.all(30.0),
+      //       color: Colors.indigo,
+      //       child: Text('Two'),
+      //     ),
+      //     Container(
+      //       padding: EdgeInsets.all(40.0),
+      //       color: Colors.teal,
+      //       child: Text('Three'),
+      //     ),
+      //   ],
+      // ),
+      //  Row(
+      //   mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+      //   crossAxisAlignment: CrossAxisAlignment.end,
+      //   children: [
+      //     Text('Hello, Developers!'),
+      //     TextButton(
+      //       onPressed: () {},
+      //       style: TextButton.styleFrom(
+      //         backgroundColor: Colors.green,
+      //         foregroundColor: Colors.white,
+      //       ),
+      //       child: Text('Click Me'),
+      //     ),
+      //     Container(
+      //       color: Colors.blueGrey,
+      //       padding: EdgeInsets.all(20.0),
+      //       child: Text('Hello, World!'),
+      //     ),
+      //   ],
+      // ),
+      //  Padding(
+      //   padding: EdgeInsets.all(90.0),
+      //   child: Text('Hello, Developer!'),
+      // ),
       // Container(
       //   padding: EdgeInsets.symmetric(horizontal: 20.0, vertical: 10.0),
       //   margin: EdgeInsets.all(20.0),
